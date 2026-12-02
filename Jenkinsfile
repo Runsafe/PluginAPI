@@ -1,7 +1,5 @@
 pipeline {
-	agent {
-		agent { label 'ant' }
-	}
+	agent { label 'ant' }
 	tools {
 		maven 'maven'
 	}
