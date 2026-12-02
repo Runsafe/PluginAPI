@@ -1,6 +1,6 @@
 pipeline {
 	agent {
-		kubernetes {
+		jenkins-agent {
 		}
 	}
 	tools {
