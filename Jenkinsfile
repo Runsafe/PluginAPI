@@ -1,7 +1,6 @@
 pipeline {
 	agent {
-		jenkins-agent {
-		}
+		agent { label 'ant' }
 	}
 	tools {
 		maven 'maven'
